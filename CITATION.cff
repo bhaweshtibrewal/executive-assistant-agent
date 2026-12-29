@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "Executive Assistant Agent"
+abstract: "Executive Assistant Agent: AI executive assistant. It keeps a leader's decision list short, walks it one item at a time, triages messages and drafts replies and call briefs without sending anything. Works in Claude Code and any agent that reads AGENTS.md. Free and open source under Apache-2.0."
+authors:
+  - given-names: "Bhawesh"
+    family-names: "Tibrewal"
+repository-code: "https://github.com/bhaweshtibrewal/executive-assistant-agent"
+url: "https://github.com/bhaweshtibrewal/xtarvrse-skills"
+license: Apache-2.0
+version: "0.1.0"
+date-released: 2026-12-30
+keywords:
+  - "AI executive assistant"
+  - "decision list"
+  - "message triage"
+  - "reply drafts"
+  - "call briefs"
+  - "inbox triage"
+  - "Claude Code skill for executives"
+  - "AI agent skill"
+  - "Agent Skills format"
+  - "Claude skill"
+  - "Claude Code skill"
+  - "ChatGPT skill"
+  - "Gemini skill"
+  - "Codex skill"
+  - "AGENTS.md"

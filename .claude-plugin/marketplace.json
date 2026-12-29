@@ -1,0 +1,14 @@
+{
+  "name": "executive-assistant-agent",
+  "description": "An AI executive assistant that protects a busy leader's time. Keeps one short decision list of what only the leader can do and walks it one item at a time, triages forwarded email, drafts replies, writes meeting recaps from the transcript and notes, keeps a waiting-on list, proposes meeting times in both time zones, reviews next week's calendar and writes one-page call briefs. Never sends, books or accepts. Use it for inbox triage, email drafts, meeting scheduling, meeting notes or \"what is waiting on me?\".",
+  "owner": {
+    "name": "Bhawesh Tibrewal"
+  },
+  "plugins": [
+    {
+      "name": "executive-assistant-agent",
+      "source": "./",
+      "description": "An AI executive assistant that protects a busy leader's time. Keeps one short decision list of what only the leader can do and walks it one item at a time, triages forwarded email, drafts replies, writes meeting recaps from the transcript and notes, keeps a waiting-on list, proposes meeting times in both time zones, reviews next week's calendar and writes one-page call briefs. Never sends, books or accepts. Use it for inbox triage, email drafts, meeting scheduling, meeting notes or \"what is waiting on me?\"."
+    }
+  ]
+}
