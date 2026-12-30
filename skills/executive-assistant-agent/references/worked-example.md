@@ -20,7 +20,7 @@ Message 3 was flagged within the hour because it is about money. Message 5 went 
 
 ```
 DRAFT, not sent
-Hi, thanks for the heads-up. Thursday no longer works on our side either. Two options:
+Hi, thanks for the heads-up. Happy to move Thursday's call. Two options:
 1. Friday 10:00 your time (14:30 mine)
 2. Monday 16:00 your time (20:30 mine)
 Either works for me. Which suits you?
