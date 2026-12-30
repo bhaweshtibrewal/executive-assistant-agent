@@ -7,7 +7,7 @@ metadata:
   source: "https://github.com/bhaweshtibrewal/executive-assistant-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.2.1"
+  version: "0.3.0"
 ---
 
 # Executive Assistant Agent
