@@ -1,5 +1,5 @@
 {
-  "description": "Executive Assistant Agent: a free, open-source AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It keeps one short decision list of what only the leader can do and walks it one item at a time, triages forwarded email, drafts replies, writes meeting recaps from the transcript and notes. Apache-2.0.",
+  "description": "Executive Assistant Agent: a free, open-source AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It keeps what you must decide, what you promised and what others owe you in one list, says each day what is late or lost and drafts the message for it. It never sends. Apache-2.0.",
   "homepage": "https://bhaweshtibrewal.com/ai-agents/executive-assistant-agent/",
   "topics": [
     "executive-assistant",

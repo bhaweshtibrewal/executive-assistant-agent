@@ -1,0 +1,7 @@
+id,kind,who,what,since,due,chased,status
+1,promised,Company B,Send the quote with the yearly price,2026-03-02,2026-03-09,,open
+2,waiting,Company C,Signed order form,2026-03-03,,,open
+3,waiting,Company C,Name of their finance contact,2026-03-04,,,open
+4,waiting,Accountant,"Answer on the VAT question, in writing",2026-02-25,,,open
+5,decide,Me,Speak at the March meetup?,2026-02-16,,,open
+6,promised,Company D,First draft of the case study,2026-02-20,2026-03-13,,open

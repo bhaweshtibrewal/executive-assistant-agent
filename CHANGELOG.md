@@ -2,6 +2,13 @@
 
 All notable changes to Executive assistant are listed here. Versions follow semantic versioning.
 
+## v0.5.0
+
+- New: `waiting.py` reads one list of decisions, promises and open replies. It says what is late, who to chase in one message, which date has moved twice and what a rewrite of the list lost: a row that is gone, a chase that was wiped, a done item that came back.
+- New: chase wording that moves the work even when nobody answers, and wording for when you are the late one.
+- Mail triage no longer sends things to roles a small company does not have. A change of bank details gets its own rule.
+- The path for one person comes first. `SKILL.md` is shorter and gives a result before it asks questions. The worked example shows the script and three drafts.
+
 ## v0.4.0
 
 - The worked example is corrected: what it says now follows from its own numbers and sources.

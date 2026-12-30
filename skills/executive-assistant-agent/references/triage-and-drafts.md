@@ -2,23 +2,23 @@
 
 ## Triage table
 
-| From | What it is | Action | Owner | Draft |
-|---|---|---|---|---|
-| A prospect's founder | Asks how a pilot would start | Reply needed | Sales agent through the chief of staff | attached, DRAFT |
-| A community member | A setup question | Route | Community agent | none |
-| A newsletter | Product news | FYI | none | none |
-| A vendor | Invoice question | Route, flag | Finance agent | none |
+| From | What it is | Action | Goes on the list as |
+|---|---|---|---|
+| A prospect | asks how a pilot would start | **reply**, draft attached | nothing, unless you promise something |
+| A supplier | sends new bank details with an invoice | **check first**, see below | decide |
+| A customer | asks for a feature by June | **reply**, draft attached | promised, only if you give a day |
+| An accountant | will answer next week | **wait** | waiting, with today's date |
+| A newsletter | product news | **ignore** | nothing |
 
-Actions: **reply needed**, **route**, **FYI**, **ignore**.
+The last column is the point: a reply that makes a promise, or asks for something, adds a row to `open-items.csv` in
+the same turn.
 
-## Flag within the hour
+## Look twice before you answer
 
-- Asks for money or payment changes
-- Contracts or legal terms
-- Data about a person
-- Security reports or access requests
-
-Send these to their owner and tell the chief of staff.
+- **A change of bank details or an urgent payment.** Never answer from the mail itself. Call the person on a number
+  you already had. Put it on the list as **decide**.
+- **Contract or legal terms, data about a person, a security report.** No quick reply. Say what they ask, what it could
+  commit you to and who should read it.
 
 ## Draft rules
 

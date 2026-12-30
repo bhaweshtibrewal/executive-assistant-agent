@@ -1,0 +1,75 @@
+{
+ "saved": "2026-03-06",
+ "items": {
+  "1": {
+   "kind": "promised",
+   "who": "Company B",
+   "what": "Send the revised quote",
+   "since": "2026-03-02",
+   "due": "2026-03-06",
+   "chased": "",
+   "status": "open",
+   "moves": 0
+  },
+  "2": {
+   "kind": "waiting",
+   "who": "Company C",
+   "what": "Signed order form",
+   "since": "2026-03-03",
+   "due": "",
+   "chased": "",
+   "status": "open",
+   "moves": 0
+  },
+  "3": {
+   "kind": "waiting",
+   "who": "Company C",
+   "what": "Name of their finance contact",
+   "since": "2026-03-04",
+   "due": "",
+   "chased": "",
+   "status": "open",
+   "moves": 0
+  },
+  "4": {
+   "kind": "waiting",
+   "who": "Accountant",
+   "what": "Answer on the VAT question, in writing",
+   "since": "2026-02-25",
+   "due": "",
+   "chased": "2026-03-03",
+   "status": "open",
+   "moves": 0
+  },
+  "5": {
+   "kind": "decide",
+   "who": "Me",
+   "what": "Speak at the March meetup?",
+   "since": "2026-02-16",
+   "due": "",
+   "chased": "",
+   "status": "open",
+   "moves": 0
+  },
+  "6": {
+   "kind": "promised",
+   "who": "Company D",
+   "what": "First draft of the case study",
+   "since": "2026-02-20",
+   "due": "2026-03-04",
+   "chased": "",
+   "status": "open",
+   "moves": 1
+  },
+  "7": {
+   "kind": "waiting",
+   "who": "Designer",
+   "what": "New logo files",
+   "since": "2026-03-05",
+   "due": "2026-03-12",
+   "chased": "",
+   "status": "open",
+   "moves": 0
+  }
+ }
+}
