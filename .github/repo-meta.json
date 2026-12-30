@@ -1,5 +1,5 @@
 {
-  "description": "Executive Assistant Agent: an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It keeps one short decision list of what only the leader can do and walks it one item at a time, triages forwarded email, drafts replies, writes meeting recaps from the transcript and notes, keeps a waiting-on list. Free under Apache-2.0.",
+  "description": "Executive Assistant Agent: a free, open-source AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It keeps one short decision list of what only the leader can do and walks it one item at a time, triages forwarded email, drafts replies, writes meeting recaps from the transcript and notes. Apache-2.0.",
   "homepage": "https://github.com/bhaweshtibrewal/xtarvrse-skills",
   "topics": [
     "executive-assistant",
@@ -14,7 +14,7 @@
     "agent-skills",
     "claude-skills",
     "claude-code-skill",
-    "agents-md",
+    "open-source",
     "codex-skills",
     "chatgpt-skills",
     "gemini-skills",
