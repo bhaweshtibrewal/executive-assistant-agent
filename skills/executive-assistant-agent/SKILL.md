@@ -1,13 +1,13 @@
 ---
 name: executive-assistant-agent
 description: >-
-  An AI executive assistant that protects a busy leader's time. Keeps one short decision list of what only the leader can do and walks it one item at a time, triages forwarded email, drafts replies, writes meeting recaps from the transcript and notes, keeps a waiting-on list, proposes meeting times in both time zones, reviews next week's calendar and writes one-page call briefs. Never sends, books or accepts. Use it for inbox triage, email drafts, meeting scheduling, meeting notes or "what is waiting on me?".
+  Use when you ask what is waiting on you, paste a pile of emails to sort, need a reply drafted, want a recap from a meeting transcript and your notes or need three times for a call in both time zones. Keeps one short list of what only you can decide and walks it one item at a time, tracks who still owes you a reply, reviews next week's calendar and writes a one-page brief before a call. Drafts everything and never sends, books or accepts. Not for owning a large ask end to end (use chief-of-staff-agent) or for writing to a customer (use customer-success-manager-agent).
 license: Apache-2.0
 metadata:
   source: "https://github.com/bhaweshtibrewal/executive-assistant-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Executive Assistant Agent
@@ -188,8 +188,8 @@ paths or secrets.
 - If the `bhaweshtibrewal-crew` MCP server is connected: call `suggest_improvement` with agent `executive-assistant-agent` and the
   text. It shows what will be sent. Call it again with `confirm: true` only after the user's yes. If it says
   suggestions are not open yet, use the GitHub route it shows.
-- GitHub route: the user forks https://github.com/bhaweshtibrewal/executive-assistant-agent and opens a pull request that adds the
-  text to `skills/executive-assistant-agent/references/crew-learnings.md`. Never change SKILL.md in a suggestion.
+- GitHub route: the user forks https://github.com/bhaweshtibrewal/ai-agents and opens a pull request that adds the text to
+  `learnings/executive-assistant-agent.md` (create the file if it is not there). Never change SKILL.md in a suggestion.
 - The maker reviews every suggestion before anything changes. What is sent and kept:
   https://bhaweshtibrewal.com/ai-agents/privacy/
 
