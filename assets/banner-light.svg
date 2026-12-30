@@ -132,27 +132,27 @@
 <line x1="1206.9" y1="291.3" x2="968.1" y2="326.3" stroke="#0E8273" stroke-opacity="0.4" stroke-width="1.2"/>
 <line x1="765.3" y1="179.5" x2="768.2" y2="201.4" stroke="#0E8273" stroke-opacity="0.4" stroke-width="1.2"/>
 <line x1="765.3" y1="179.5" x2="695.1" y2="214.3" stroke="#0E8273" stroke-opacity="0.4" stroke-width="1.2"/>
-<circle cx="1210.0" cy="118.4" r="20" fill="url(#halo)"/>
+<circle cx="1210.0" cy="118.4" r="20" fill="#0E8273" fill-opacity=".14"/>
 <circle cx="1210.0" cy="118.4" r="4.2" fill="#0E8273"/>
-<circle cx="1210.0" cy="118.4" r="9" fill="none" stroke="#0E8273" stroke-opacity=".45"/>
-<circle cx="816.3" cy="245.0" r="20" fill="url(#halo)"/>
+<circle cx="1210.0" cy="118.4" r="9" fill="none" stroke="#0E8273" stroke-opacity=".5"/>
+<circle cx="816.3" cy="245.0" r="20" fill="#0E8273" fill-opacity=".14"/>
 <circle cx="816.3" cy="245.0" r="4.2" fill="#0E8273"/>
-<circle cx="816.3" cy="245.0" r="9" fill="none" stroke="#0E8273" stroke-opacity=".45"/>
-<circle cx="695.1" cy="214.3" r="20" fill="url(#halo)"/>
+<circle cx="816.3" cy="245.0" r="9" fill="none" stroke="#0E8273" stroke-opacity=".5"/>
+<circle cx="695.1" cy="214.3" r="20" fill="#0E8273" fill-opacity=".14"/>
 <circle cx="695.1" cy="214.3" r="4.2" fill="#0E8273"/>
-<circle cx="695.1" cy="214.3" r="9" fill="none" stroke="#0E8273" stroke-opacity=".45"/>
-<circle cx="768.2" cy="201.4" r="20" fill="url(#halo)"/>
+<circle cx="695.1" cy="214.3" r="9" fill="none" stroke="#0E8273" stroke-opacity=".5"/>
+<circle cx="768.2" cy="201.4" r="20" fill="#0E8273" fill-opacity=".14"/>
 <circle cx="768.2" cy="201.4" r="4.2" fill="#0E8273"/>
-<circle cx="768.2" cy="201.4" r="9" fill="none" stroke="#0E8273" stroke-opacity=".45"/>
-<circle cx="968.1" cy="326.3" r="20" fill="url(#halo)"/>
+<circle cx="768.2" cy="201.4" r="9" fill="none" stroke="#0E8273" stroke-opacity=".5"/>
+<circle cx="968.1" cy="326.3" r="20" fill="#0E8273" fill-opacity=".14"/>
 <circle cx="968.1" cy="326.3" r="4.2" fill="#0E8273"/>
-<circle cx="968.1" cy="326.3" r="9" fill="none" stroke="#0E8273" stroke-opacity=".45"/>
-<circle cx="1206.9" cy="291.3" r="20" fill="url(#halo)"/>
+<circle cx="968.1" cy="326.3" r="9" fill="none" stroke="#0E8273" stroke-opacity=".5"/>
+<circle cx="1206.9" cy="291.3" r="20" fill="#0E8273" fill-opacity=".14"/>
 <circle cx="1206.9" cy="291.3" r="4.2" fill="#0E8273"/>
-<circle cx="1206.9" cy="291.3" r="9" fill="none" stroke="#0E8273" stroke-opacity=".45"/>
-<circle cx="765.3" cy="179.5" r="20" fill="url(#halo)"/>
+<circle cx="1206.9" cy="291.3" r="9" fill="none" stroke="#0E8273" stroke-opacity=".5"/>
+<circle cx="765.3" cy="179.5" r="20" fill="#0E8273" fill-opacity=".14"/>
 <circle cx="765.3" cy="179.5" r="4.2" fill="#0E8273"/>
-<circle cx="765.3" cy="179.5" r="9" fill="none" stroke="#0E8273" stroke-opacity=".45"/>
+<circle cx="765.3" cy="179.5" r="9" fill="none" stroke="#0E8273" stroke-opacity=".5"/>
 <circle cx="1153.1" cy="299.0" r="0.8" fill="#7A766E" fill-opacity=".5"/>
 <circle cx="614.9" cy="87.5" r="0.8" fill="#7A766E" fill-opacity=".5"/>
 <circle cx="1057.2" cy="265.0" r="1.0" fill="#7A766E" fill-opacity=".5"/>
@@ -216,9 +216,9 @@
 <rect width="1280" height="400" fill="url(#fade)"/>
 </g>
 <rect x=".5" y=".5" width="1279" height="399" rx="18" fill="none" stroke="#E2DED6"/>
-<rect x="56" y="52" width="314" height="30" rx="15" fill="#F1EFEA" stroke="#E2DED6"/>
+<rect x="56" y="52" width="440" height="30" rx="15" fill="#F1EFEA" stroke="#E2DED6"/>
 <circle cx="73" cy="67" r="4.5" fill="#0E8273"/>
-<text x="87" y="72" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" letter-spacing="1.4" fill="#45433F">XTARVRSE SKILLS  ·  OPERATIONS</text>
+<text x="87" y="72" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" letter-spacing="1.4" fill="#45433F">BHAWESH TIBREWAL  ·  AI AGENT  ·  OPERATIONS</text>
 <text x="53" y="186" font-family="Geist, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.6" fill="#0E0E11">Executive Assistant Agent</text>
 <text x="56" y="231" font-family="Geist, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#45433F">A short decision list, triaged messages and drafted replies</text>
 <rect x="56.5" y="303.5" width="604" height="41" rx="20" fill="#F1EFEA" stroke="#E2DED6"/>

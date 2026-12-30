@@ -132,27 +132,27 @@
 <line x1="1206.9" y1="484.4" x2="1210.0" y2="173.2" stroke="#4FD8C6" stroke-opacity="0.35" stroke-width="1.2"/>
 <line x1="765.3" y1="283.1" x2="768.2" y2="322.5" stroke="#4FD8C6" stroke-opacity="0.35" stroke-width="1.2"/>
 <line x1="765.3" y1="283.1" x2="695.1" y2="345.7" stroke="#4FD8C6" stroke-opacity="0.35" stroke-width="1.2"/>
-<circle cx="1210.0" cy="173.2" r="20" fill="url(#halo)"/>
+<circle cx="1210.0" cy="173.2" r="20" fill="#4FD8C6" fill-opacity=".14"/>
 <circle cx="1210.0" cy="173.2" r="4.2" fill="#4FD8C6"/>
-<circle cx="1210.0" cy="173.2" r="9" fill="none" stroke="#4FD8C6" stroke-opacity=".45"/>
-<circle cx="816.3" cy="401.0" r="20" fill="url(#halo)"/>
+<circle cx="1210.0" cy="173.2" r="9" fill="none" stroke="#4FD8C6" stroke-opacity=".5"/>
+<circle cx="816.3" cy="401.0" r="20" fill="#4FD8C6" fill-opacity=".14"/>
 <circle cx="816.3" cy="401.0" r="4.2" fill="#4FD8C6"/>
-<circle cx="816.3" cy="401.0" r="9" fill="none" stroke="#4FD8C6" stroke-opacity=".45"/>
-<circle cx="695.1" cy="345.7" r="20" fill="url(#halo)"/>
+<circle cx="816.3" cy="401.0" r="9" fill="none" stroke="#4FD8C6" stroke-opacity=".5"/>
+<circle cx="695.1" cy="345.7" r="20" fill="#4FD8C6" fill-opacity=".14"/>
 <circle cx="695.1" cy="345.7" r="4.2" fill="#4FD8C6"/>
-<circle cx="695.1" cy="345.7" r="9" fill="none" stroke="#4FD8C6" stroke-opacity=".45"/>
-<circle cx="768.2" cy="322.5" r="20" fill="url(#halo)"/>
+<circle cx="695.1" cy="345.7" r="9" fill="none" stroke="#4FD8C6" stroke-opacity=".5"/>
+<circle cx="768.2" cy="322.5" r="20" fill="#4FD8C6" fill-opacity=".14"/>
 <circle cx="768.2" cy="322.5" r="4.2" fill="#4FD8C6"/>
-<circle cx="768.2" cy="322.5" r="9" fill="none" stroke="#4FD8C6" stroke-opacity=".45"/>
-<circle cx="968.1" cy="547.4" r="20" fill="url(#halo)"/>
+<circle cx="768.2" cy="322.5" r="9" fill="none" stroke="#4FD8C6" stroke-opacity=".5"/>
+<circle cx="968.1" cy="547.4" r="20" fill="#4FD8C6" fill-opacity=".14"/>
 <circle cx="968.1" cy="547.4" r="4.2" fill="#4FD8C6"/>
-<circle cx="968.1" cy="547.4" r="9" fill="none" stroke="#4FD8C6" stroke-opacity=".45"/>
-<circle cx="1206.9" cy="484.4" r="20" fill="url(#halo)"/>
+<circle cx="968.1" cy="547.4" r="9" fill="none" stroke="#4FD8C6" stroke-opacity=".5"/>
+<circle cx="1206.9" cy="484.4" r="20" fill="#4FD8C6" fill-opacity=".14"/>
 <circle cx="1206.9" cy="484.4" r="4.2" fill="#4FD8C6"/>
-<circle cx="1206.9" cy="484.4" r="9" fill="none" stroke="#4FD8C6" stroke-opacity=".45"/>
-<circle cx="765.3" cy="283.1" r="20" fill="url(#halo)"/>
+<circle cx="1206.9" cy="484.4" r="9" fill="none" stroke="#4FD8C6" stroke-opacity=".5"/>
+<circle cx="765.3" cy="283.1" r="20" fill="#4FD8C6" fill-opacity=".14"/>
 <circle cx="765.3" cy="283.1" r="4.2" fill="#4FD8C6"/>
-<circle cx="765.3" cy="283.1" r="9" fill="none" stroke="#4FD8C6" stroke-opacity=".45"/>
+<circle cx="765.3" cy="283.1" r="9" fill="none" stroke="#4FD8C6" stroke-opacity=".5"/>
 <circle cx="1153.1" cy="478.4" r="0.8" fill="#7C776E" fill-opacity=".5"/>
 <circle cx="614.9" cy="139.9" r="0.8" fill="#7C776E" fill-opacity=".5"/>
 <circle cx="1057.2" cy="424.0" r="1.0" fill="#7C776E" fill-opacity=".5"/>
@@ -215,9 +215,9 @@
 <circle cx="634.9" cy="318.6" r="0.8" fill="#7C776E" fill-opacity=".5"/>
 <rect width="1280" height="640" fill="url(#fade)"/>
 </g>
-<rect x="72" y="68" width="314" height="30" rx="15" fill="#15151A" stroke="#2A2A31"/>
+<rect x="72" y="68" width="440" height="30" rx="15" fill="#15151A" stroke="#2A2A31"/>
 <circle cx="89" cy="83" r="4.5" fill="#4FD8C6"/>
-<text x="103" y="88" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" letter-spacing="1.4" fill="#B9B4AA">XTARVRSE SKILLS  ·  OPERATIONS</text>
+<text x="103" y="88" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" letter-spacing="1.4" fill="#B9B4AA">BHAWESH TIBREWAL  ·  AI AGENT  ·  OPERATIONS</text>
 <text x="69" y="245" font-family="Geist, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="-2.3" fill="#F6F3EC">Executive</text>
 <text x="69" y="326" font-family="Geist, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="-2.3" fill="#F6F3EC">Assistant Agent</text>
 <text x="72" y="383" font-family="Geist, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="28" fill="#B9B4AA">A short decision list, triaged messages and drafted</text>
