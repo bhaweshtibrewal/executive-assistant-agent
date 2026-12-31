@@ -2,6 +2,12 @@
 
 All notable changes to Executive assistant are listed here. Versions follow semantic versioning.
 
+## v0.5.1
+
+Fixes to `waiting.py`.
+
+- Fixed: a cell with a line break could show itself as a line of its own such as CHASE or LATE. Each cell is one line now, without hidden characters and screen control codes. Lists saved by an earlier version still compare.
+
 ## v0.5.0
 
 - New: `waiting.py` reads one list of decisions, promises and open replies. It says what is late, who to chase in one message, which date has moved twice and what a rewrite of the list lost: a row that is gone, a chase that was wiped, a done item that came back.

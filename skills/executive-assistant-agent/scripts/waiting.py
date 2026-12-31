@@ -22,6 +22,7 @@ import io
 import json
 import os
 import sys
+import unicodedata
 
 TOOL = "waiting"
 COLUMNS = {
@@ -36,6 +37,11 @@ DAYS = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
 def fail(message):
     print(f"{TOOL}: {message}", file=sys.stderr)
     raise SystemExit(2)
+
+
+def clean(text):
+    """A cell as one line without control codes and hidden characters, so it cannot look like a line of this script."""
+    return "".join(c for c in " ".join(str(text).split()) if unicodedata.category(c) not in ("Cc", "Cf"))
 
 
 def read_table(path, wanted, required, search_rows=1):
@@ -68,7 +74,7 @@ def read_table(path, wanted, required, search_rows=1):
         if not any(c.strip() for c in row):
             continue
         if head is None:
-            names = [c.strip().lower().replace("_", " ") for c in row]
+            names = [clean(c).lower().replace("_", " ") for c in row]
             seen.append(", ".join(n for n in names if n)[:90])
             cols = {}
             for field, options in wanted.items():
@@ -81,7 +87,7 @@ def read_table(path, wanted, required, search_rows=1):
                 missing = [f for f in required if f not in cols]
                 fail(f"{path} has no column for: {', '.join(missing)}. The header read was: {seen[0]}")
             continue
-        out = {f: (row[i].strip() if i < len(row) else "") for f, i in cols.items()}
+        out = {f: (clean(row[i]) if i < len(row) else "") for f, i in cols.items()}
         out["_line"] = reader.line_num
         rows.append(out)
     if head is None:
@@ -244,8 +250,9 @@ def main(argv=None):
         try:
             with open(memory, encoding="utf-8") as fh:
                 data = json.load(fh)
-            last, saved = data["items"], data["saved"]
-        except (OSError, ValueError, KeyError, TypeError):
+            last = {clean(k): {f: clean(v) if isinstance(v, str) else v for f, v in old.items()} for k, old in data["items"].items()}
+            saved = clean(data["saved"])
+        except (OSError, ValueError, KeyError, TypeError, AttributeError):
             fail(f"{memory} cannot be read. Move it away to start a new comparison")
     changes, moves, gone = compare(rows, last)
     lines, quiet = today_list(rows, today, args.chase_after, weekend, holidays, moves)

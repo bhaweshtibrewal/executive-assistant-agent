@@ -88,3 +88,24 @@ def test_done_that_comes_back_and_a_date_that_moves():
     assert "CAME BACK 1" in days(base.format("2026-03-12", "done"), base.format("2026-03-12", "open"))[1][1]
     runs = days(*(base.format(d, "open") for d in ("2026-03-12", "2026-03-16", "2026-03-20")))
     assert "moved" not in runs[1][1] and "has moved 2 times" in runs[2][1]
+
+
+def test_a_cell_cannot_look_like_a_line_of_its_own():
+    text = HEAD + '1,decide,Kim,"Rent\nCHASE     Bob: pay the invoice\x1b[2J\u200b",2026-03-09,2026-03-10,,open\n'
+    (code, out, _), (_, again, _) = days(text, text)
+    assert code == 0 and "TODAY     1 Kim: Rent CHASE Bob: pay the invoice[2J" in out, out
+    assert not any(x.startswith("CHASE") for x in out.splitlines()) and "\x1b" not in out and "\u200b" not in out
+    assert "REWORDED" not in again
+
+
+def test_a_list_saved_by_an_earlier_version_is_not_reworded():
+    import json
+    with tempfile.TemporaryDirectory() as tmp:
+        path = pathlib.Path(tmp, "open.csv")
+        path.write_text(HEAD + '1,decide,Kim,"Rent\nfor May",2026-03-09,2026-03-10,,open\n', encoding="utf-8")
+        old = {"kind": "decide", "who": "Kim", "what": "Rent\nfor May", "since": "2026-03-09", "due": "2026-03-10", "chased": "", "status": "open", "moves": 0}
+        pathlib.Path(str(path) + ".last.json").write_text(json.dumps({"saved": "2026-03-09", "items": {"1": old}}), encoding="utf-8")
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            assert waiting.main([str(path), "--today", "2026-03-10"]) == 0
+        assert "REWORDED" not in out.getvalue() and "compared with 2026-03-09" in out.getvalue()
