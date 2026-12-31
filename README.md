@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <img src="assets/header-light.png" alt="Executive Assistant Agent: A short decision list, triaged messages and drafted replies. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
+  <img src="assets/header-light.png" alt="Executive Assistant Agent: Nothing falls off your list without you knowing. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
 </picture>
 
 # Executive Assistant Agent: AI agent skill
@@ -15,13 +15,37 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 <h3><a href="#quick-install">Install</a> &nbsp;·&nbsp; <a href="https://github.com/bhaweshtibrewal/ai-agents">The whole AI crew</a></h3>
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="A captured run of waiting.py on an invented list: one item is gone, one chase was wiped, a promise is late, one date has moved twice and two questions for one company go in one message." width="100%"></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="A captured run of waiting.py on an invented list: one item is gone, one chase was wiped, a promise is late and one date moved twice." width="100%"></picture></p>
 
 </div>
 
 **Executive Assistant Agent** is a free, open-source AI agent skill. It keeps what you must decide, what you promised and what others owe you in one list, says each day what is late or lost and drafts the message for it. It never sends. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
 
 ## What it does
+
+<h3>It remembers what the last list said</h3>
+
+<img align="right" src="assets/row-1.svg" alt="It remembers what the last list said: a captured run" width="470">
+
+It names the row that is gone and the chase that was wiped, so tidying up cannot lose a thing.
+
+<br clear="all">
+
+<h3>One chase, everything in it</h3>
+
+<img align="right" src="assets/row-2.svg" alt="One chase, everything in it: quoted from the worked example" width="470">
+
+Two open questions for one person become one message, ready to send.
+
+<br clear="all">
+
+<h3>Money mail gets a phone call</h3>
+
+<img align="right" src="assets/row-3.svg" alt="Money mail gets a phone call: quoted from the worked example" width="470">
+
+New bank details in a mail are never answered from that mail.
+
+<br clear="all">
 
 **What it won't do:** owning a large ask end to end (use the [Chief of Staff Agent](https://github.com/bhaweshtibrewal/chief-of-staff-agent)) or writing to a customer (use the [Customer Success Manager Agent](https://github.com/bhaweshtibrewal/customer-success-manager-agent)).
 
@@ -52,13 +76,14 @@ The worked example is in `references/worked-example.md`.
 <details>
 <summary><b>Repeat the runs on this page</b></summary>
 
-The terminal at the top is a captured run of the files in this repo. Nothing in it was edited, long lines are only
-wrapped. To repeat it:
+Every terminal on this page is a captured run of the files in this repo. Nothing in it was edited, long lines are only
+wrapped. To repeat them:
 
 ```bash
 git clone https://github.com/bhaweshtibrewal/executive-assistant-agent
 cd executive-assistant-agent/examples
 python3 -I ../skills/executive-assistant-agent/scripts/waiting.py open-items.csv --today 2026-03-10
+python3 -I ../skills/executive-assistant-agent/scripts/waiting.py open-items.csv --today 2026-03-10 | grep -E "LOST|GONE"
 ```
 
 </details>
