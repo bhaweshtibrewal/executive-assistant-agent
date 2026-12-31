@@ -2,6 +2,12 @@
 
 All notable changes to Executive assistant are listed here. Versions follow semantic versioning.
 
+## v0.5.2
+
+- The page has a new title: "Executive Assistant: see what waits for you and who owes you an answer". What it runs in stands in the first line under it.
+- New part "Make this agent better": how to report a wrong answer or change the text in the browser, without a terminal.
+- `tools/check_repo.py` is the crew's current copy.
+
 ## v0.5.1
 
 Fixes to `waiting.py`.
