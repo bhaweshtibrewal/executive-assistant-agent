@@ -23,20 +23,20 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 ## What it does
 
-<h3>It remembers what yesterday's list said</h3>
-
-Ask a chat to tidy your to-do list and an item can vanish without a word. Here a small script compares today's list with
-the last one. It names the row that is gone, the chase that was wiped and the date that has moved twice. The picture
-above is a real run on the invented list in `examples/`.
-
-<h3>One chase, everything in it</h3>
-
-Three open questions for one person become one message. If they stay silent after that, it is your call and it says so.
-
 **What it won't do:** owning a large ask end to end (use the [Chief of Staff Agent](https://github.com/bhaweshtibrewal/chief-of-staff-agent)) or writing to a customer (use the [Customer Success Manager Agent](https://github.com/bhaweshtibrewal/customer-success-manager-agent)).
 
 <details>
 <summary><b>Everything it does, in full</b></summary>
+
+### It remembers what yesterday's list said
+
+Ask a chat to tidy your to-do list and an item can vanish without a word. Here a small script compares today's list with
+the last one. It names the row that is gone, the chase that was wiped and the date that has moved twice. The picture
+at the top is a real run on the invented list in `examples/`.
+
+### One chase, everything in it
+
+Three open questions for one person become one message. If they stay silent after that, it is your call and it says so.
 
 1. **One list.** Decisions, promises and open replies, each with an id that never changes.
 2. **The daily run.** Late, due, chase, no date, moved twice and lost since yesterday.
