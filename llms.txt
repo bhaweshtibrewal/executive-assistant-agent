@@ -1,6 +1,6 @@
 # Executive Assistant Agent
 
-> Executive Assistant Agent: an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It keeps what you must decide, what you promised and what others owe you in one list, says each day what is late or lost and drafts the message for it. It never sends. Free under Apache-2.0.
+> Executive Assistant Agent: an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. Nothing falls off your list without you knowing. Keeps one list of what you must decide, what you promised and what others owe you. A small script reads it each day: what is late, who to chase in one message, which date has moved twice and which item silently disappeared when the list was rewritten. Free under Apache-2.0.
 
 Executive Assistant Agent is part of Bhawesh Tibrewal's AI Crew (https://github.com/bhaweshtibrewal/ai-agents).
 Made by Bhawesh Tibrewal. Source: https://github.com/bhaweshtibrewal/executive-assistant-agent. Apache-2.0. See NOTICE.
