@@ -32,7 +32,7 @@ COLUMNS = {
 }
 KINDS = ("decide", "promised", "waiting")
 STATES = ("open", "done", "dropped")
-DAYS = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
+DAYS = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
 
 def fail(message):
     print(f"{TOOL}: {message}", file=sys.stderr)
@@ -235,7 +235,12 @@ def main(argv=None):
     ap.add_argument("--accept-gone", action="store_true", help="save although an open item is gone")
     args = ap.parse_args(argv)
     today = args.today or dt.date.today()
-    weekend = {DAYS.index(d) for d in (x.strip().lower()[:3] for x in args.weekend.split(",")) if d in DAYS}
+    weekend = set()
+    for text in filter(None, (x.strip().lower() for x in args.weekend.split(","))):
+        day = next((n for n, name in enumerate(DAYS) if len(text) > 2 and name.startswith(text)), None)
+        if day is None and text != "none":
+            fail(f"--weekend {text!r} is not a day. Write it like sat,sun")
+        weekend |= set() if day is None else {day}
     holidays = set()
     for text in filter(None, (x.strip() for x in args.holidays.split(","))):
         if iso_day(text) is None:
@@ -243,7 +248,9 @@ def main(argv=None):
         holidays.add(iso_day(text))
     if len(weekend) > 6 or args.chase_after < 1:
         fail("a week needs a working day and --chase-after must be 1 or more")
-    rows, bad = check(read_table(args.list_path, COLUMNS, ("id", "kind", "who", "what", "due", "status")))
+    table = read_table(args.list_path, COLUMNS, ("id", "kind", "who", "what", "due", "status"))
+    rows, bad = check(table)
+    unread = {r["id"] for r in table} - {r["id"] for r in rows}  # named as NOT READ below, so not gone
     memory = args.list_path + ".last.json"
     last, saved = {}, None
     if os.path.exists(memory):
@@ -254,7 +261,7 @@ def main(argv=None):
             saved = clean(data["saved"])
         except (OSError, ValueError, KeyError, TypeError, AttributeError):
             fail(f"{memory} cannot be read. Move it away to start a new comparison")
-    changes, moves, gone = compare(rows, last)
+    changes, moves, gone = compare(rows, {k: v for k, v in last.items() if k not in unread})
     lines, quiet = today_list(rows, today, args.chase_after, weekend, holidays, moves)
     print(f"Open items on {today}" + (f", compared with {saved}" if saved else ", first run: nothing to compare with"))
     for line in changes + lines:

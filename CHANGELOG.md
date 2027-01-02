@@ -2,6 +2,13 @@
 
 All notable changes to Executive assistant are listed here. Versions follow semantic versioning.
 
+## v0.5.4
+
+- Fixed: an open row with a wrong date was called GONE ("nobody closed it") although it was still in the list. It is only named as not
+  read now.
+- Fixed: a day off that the script did not understand (`--weekend sa,so`) was dropped without a word, so weekends counted as working days
+  and a chase came too early. The script stops now and says which day it did not understand.
+
 ## v0.5.3
 
 - The public text no longer names specific AI tools: it says any AI assistant or agent.

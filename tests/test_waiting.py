@@ -109,3 +109,18 @@ def test_a_list_saved_by_an_earlier_version_is_not_reworded():
         with contextlib.redirect_stdout(out):
             assert waiting.main([str(path), "--today", "2026-03-10"]) == 0
         assert "REWORDED" not in out.getvalue() and "compared with 2026-03-09" in out.getvalue()
+
+
+def test_a_row_that_cannot_be_read_is_not_gone():
+    good = HEAD + "1,promised,B,Draft,2026-03-01,2026-03-12,,open\n2,decide,Me,Pick,2026-03-09,,,open\n"
+    out = days(good, HEAD + "1,promised,B,Draft,2026-03-01,12/03/2026,,open\n")[1][1]
+    assert "NOT READ  line 2" in out and "GONE      1" not in out and "GONE      2 Me: Pick" in out and "NOT SAVED" in out, out
+
+
+def test_a_weekend_that_is_not_understood_stops():
+    row = HEAD + "1,waiting,B,Reply,2026-03-05,,,open\n"
+    for wrong in ("sa,so", "sat sun", "satt", "sat;sun"):
+        code, out, err = days(row, flags=("--weekend", wrong))[0]
+        assert code == 2 and not out and "weekend" in err, (wrong, out)
+    for right in ("sat,sun", "Saturday, Sunday", "fri,sat", "", "none", "thurs,fri", "sun,"):
+        assert days(row, flags=("--weekend", right))[0][0] == 0, right
