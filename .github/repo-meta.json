@@ -1,5 +1,5 @@
 {
-  "description": "Executive Assistant Agent: a free, open-source AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It keeps what you must decide, what you promised and what others owe you in one list, says each day what is late or lost and drafts the message for it. It never sends. Apache-2.0.",
+  "description": "Executive Assistant Agent: a free, open-source AI agent skill for any AI assistant or agent. It keeps what you must decide, what you promised and what others owe you in one list, says each day what is late or lost and drafts the message for it. It never sends. Apache-2.0.",
   "homepage": "https://bhaweshtibrewal.com/ai-agents/executive-assistant-agent/",
   "topics": [
     "executive-assistant",
@@ -12,16 +12,13 @@
     "task-management",
     "founder-tools",
     "agent-skills",
-    "claude-skills",
-    "claude-code-skill",
     "open-source",
-    "codex-skills",
-    "chatgpt-skills",
-    "gemini-skills",
-    "cursor-skills",
-    "copilot-skills",
     "ai-agent-skills",
-    "xtarvrse"
+    "xtarvrse",
+    "ai-assistant",
+    "agent-skill",
+    "skill-md",
+    "ai-coding-agent"
   ],
   "social_preview": "assets/social-preview.png"
 }
